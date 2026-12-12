@@ -6,6 +6,7 @@ import { QuoteBlock } from "@/components/common/quote";
 import { FaGithub, FaLinkedin, FaTelegramPlane, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
+import Script from "next/script";
 
 export const Footer = () => {
     const navLinks = [
@@ -69,6 +70,23 @@ export const Footer = () => {
                         </li>
                     ))}
                 </ul>
+                {/* buy me a coffee  */}
+                <div className="mt-6 flex justify-center">
+                    <Script
+                        strategy="afterInteractive"
+                        type="text/javascript"
+                        src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js"
+                        data-name="bmc-button"
+                        data-slug="dhirajaryaa"
+                        data-color="#FFDD00"
+                        data-emoji="☕"
+                        data-font="Cookie"
+                        data-text="Buy coffee on me"
+                        data-outline-color="#000000"
+                        data-font-color="#000000"
+                        data-coffee-color="#ffffff"
+                    />
+                </div>
                 <p className="mt-4 text-[12px] text-muted-foreground text-center">
                     © 2026 {profile.name} — built mostly from the internet.
                 </p>
