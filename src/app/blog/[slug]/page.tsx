@@ -136,7 +136,7 @@ export default async function PostPage({ params }: PostPageProps) {
             url: site.url,
             image: `${site.url}/logo.webp`,
         },
-        image: `${site.url}/blog/${post.slug}/opengraph-image`,
+        image: `${site.url}/og/og.png`,
         articleSection: post.tags[0] ?? "Writing",
     };
 

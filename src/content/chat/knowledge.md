@@ -34,7 +34,6 @@ Do not invent his age, years of professional experience, academic qualifications
 - Instagram: https://instagram.com/dhirajarya01
 - Email: dhirajarya.ptn@gmail.com or hello@dhirajarya.in
 - Resume PDF: https://dhirajarya.in/resume.pdf
-- Alternative resume: https://drive.google.com/file/d/1ClHy3E1LAc4mVUurzYGVTI5IXY3mTY26/view
 
 ## 3. Technical Skills
 

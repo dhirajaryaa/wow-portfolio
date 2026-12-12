@@ -120,7 +120,7 @@ export const socials = {
 
 export const links = {
     ...socials,
-    "resume": "https://drive.google.com/file/d/1ClHy3E1LAc4mVUurzYGVTI5IXY3mTY26/view"
+    "resume": "/resume.pdf"
 };
 
 export const contact = {

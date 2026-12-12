@@ -23,7 +23,7 @@ export function buildLlmsTxt() {
     lines.push(`- **Telegram:** ${links.telegram}`);
     lines.push(`- **YouTube:** ${links.youtube}`);
     lines.push(`- **Instagram:** ${links.instagram}`);
-    lines.push(`- **Resume:** ${site.url}/resume.pdf | ${links.resume}`);
+    lines.push(`- **Resume:** ${site.url}/resume.pdf`);
     lines.push("");
 
     /* ---------------- stack ---------------- */
