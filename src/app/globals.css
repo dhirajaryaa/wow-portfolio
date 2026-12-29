@@ -226,3 +226,25 @@
     }
   }
 }
+
+/* gentle floating motion for New Year balloons */
+.balloon-float {
+  animation: balloon-float 6.5s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  will-change: transform;
+}
+
+@keyframes balloon-float {
+  0%,
+  100% {
+    transform: translate3d(0, -5px, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(0, 6px, 0) rotate(1.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .balloon-float {
+    animation: none;
+  }
+}

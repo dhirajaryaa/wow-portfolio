@@ -8,6 +8,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { SearchProvider, SearchDialog } from "@/components/search";
 import { ChatProvider, ChatTrigger, ChatWindow } from "@/components/chat";
 import { Footer } from "@/components/common/footer";
+import { NewYearCelebration } from "@/components/common/new-year-celebration";
 import { ogImages, profile, site, socials } from "@/lib/config";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
@@ -100,6 +101,7 @@ export default function RootLayout({
               </ChatProvider>
             </SearchProvider>
             <ThemeShortcut />
+            <NewYearCelebration />
             {/* footer is global — mounted once here instead of per page */}
             <div className="mx-auto w-full max-w-3xl px-10 pb-10">
               <hr className="mt-4" />
