@@ -243,7 +243,7 @@ This setup reflects Dhiraj's preference for a customizable, keyboard-driven deve
 
 ## 8. Interests & Personality
 
-**Book:** *Ikigai* by Héctor García and Francesc Miralles.
+**Books:** *Gunahon Ka Devta* by Dharamvir Bharati (currently reading), *Ikigai* by Héctor García and Francesc Miralles (paused), and *October Junction* by Divya Prakash Dubey (completed).
 
 **Movies:** *Interstellar* (2014), *The Social Network* (2010), and *LifeHack* (2025).
 

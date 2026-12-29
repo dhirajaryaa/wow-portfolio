@@ -91,7 +91,7 @@ export type Book = {
     title: string;
     author: string;
     line: string;
-    status: "Reading" | "Read" | "Want to read";
+    status: "Reading" | "Paused" | "Read" | "Want to read";
 };
 
 export type Movie = {
@@ -736,11 +736,25 @@ export const pdfanyTools: PdfCategory[] = [
 
 export const books: Book[] = [
     {
+        slug: "gunahon-ka-devta",
+        title: "Gunahon Ka Devta",
+        author: "Dharamvir Bharati",
+        line: "A classic Hindi novel set in Allahabad, tracing the emotional and poignant story of Chander and Sudha across love, sacrifice, and social constraints.",
+        status: "Reading",
+    },
+    {
         slug: "ikigai",
         title: "Ikigai",
         author: "Héctor García & Francesc Miralles",
         line: "The Japanese secret to a long and happy life. A journey into the Okinawan philosophy of finding purpose and joy in everyday living.",
-        status: "Reading",
+        status: "Paused",
+    },
+    {
+        slug: "october-junction",
+        title: "October Junction",
+        author: "Divya Prakash Dubey",
+        line: "A contemporary Hindi novel about Chitra and Sudeep, who first meet in Varanasi and reunite once every year on the 10th of October over a decade.",
+        status: "Read",
     },
 ];
 

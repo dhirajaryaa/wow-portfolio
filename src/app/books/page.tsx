@@ -1,7 +1,7 @@
 import { Container } from "@/components/common/container";
 import { PageHeader } from "@/components/common/page-header";
 import { SectionHeading } from "@/components/common/section-heading";
-import { books, ogImages } from "@/lib/config";
+import { books, ogImages, type Book } from "@/lib/config";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,6 +13,8 @@ export const metadata: Metadata = {
         "reading list",
         "book recommendations",
         "Ikigai",
+        "October Junction",
+        "Gunahon Ka Devta",
         "programming books",
         "self-taught engineer",
     ],
@@ -26,8 +28,9 @@ export const metadata: Metadata = {
     },
 };
 
-const statusStyles: Record<string, string> = {
+const statusStyles: Record<Book["status"], string> = {
     Reading: "border-blue-400/40 text-blue-600 dark:text-blue-400",
+    Paused: "border-amber-400/40 text-amber-600 dark:text-amber-400",
     Read: "border-green-400/40 text-green-600 dark:text-green-400",
     "Want to read": "border-muted text-muted-foreground",
 };
@@ -37,7 +40,7 @@ export default function BooksPage() {
         <Container className="py-12 sm:py-20">
             <PageHeader
                 title="Books"
-                count={`0${books.length}`}
+                count={String(books.length).padStart(2, "0")}
                 description="Books that shaped my thinking. I keep the list short because a long one is just a list."
             />
 
@@ -47,7 +50,7 @@ export default function BooksPage() {
             <section className="flex flex-col justify-center gap-4 py-10 md:py-14">
                 <SectionHeading
                     title="Reading List"
-                    hint="currently reading, and finished."
+                    hint="currently reading, paused, and finished."
                 />
 
                 <ul className="flex flex-col gap-2">
