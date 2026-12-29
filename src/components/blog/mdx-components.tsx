@@ -79,7 +79,7 @@ export const mdxComponents: MDXComponents = {
     a: ({ href, children, ...props }) => (
         <a
             href={href}
-            className="text-foreground decoration-muted-foreground/40 underline-offset-[3px] transition-colors hover:decoration-foreground"
+            className="text-foreground underline decoration-muted-foreground/40 underline-offset-[3px] transition-colors hover:decoration-foreground"
             {...(isExternal(href) ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             {...props}
         >

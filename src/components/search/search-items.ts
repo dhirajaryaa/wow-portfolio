@@ -162,6 +162,24 @@ export const getSearchItems = (): SearchItem[] => {
 
     // Blog posts
     {
+      id: "post-2026-wrap",
+      title: "2026: The Year I Built, Learned, and Questioned Myself",
+      description:
+        "Looking back at 2026 — shipping BlogDrop and QueryMate, missing my first developer job, and focusing on 2027.",
+      category: "Writing",
+      href: "/blog/2026-wrap",
+      icon: FileText,
+      keywords: [
+        "blog",
+        "2026",
+        "year in review",
+        "blogdrop",
+        "querymate",
+        "career",
+        "reflections",
+      ],
+    },
+    {
       id: "post-nextjs-app-router",
       title: "Next.js App Router in Practice: What Actually Changed",
       description:

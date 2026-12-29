@@ -206,6 +206,14 @@ For all utility products, treat the descriptions above as the documented product
 
 Dhiraj publishes technical writing at https://dhirajarya.in/blog. The blog and site-wide RSS feed are generated from the same source files.
 
+### 2026: The Year I Built, Learned, and Questioned Myself
+**URL:** https://dhirajarya.in/blog/2026-wrap  
+**Published:** December 29, 2026  
+**Reading time:** 7 minutes  
+**Tags:** 2026, year in review, career, reflections, engineering.
+
+Reflects on 2026 — shipping BlogDrop (which crossed ~800–900 active users in December 2026) and QueryMate, learning with AI tools, losing focus briefly in winter, ending the year grateful for the growth while still aiming for his first developer job in 2027.
+
 ### Why I Built BlogDrop
 **URL:** https://dhirajarya.in/blog/why-i-built-blogdrop  
 **Published:** September 28, 2026  
