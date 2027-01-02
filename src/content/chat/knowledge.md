@@ -128,14 +128,17 @@ Do not claim that SQL generation is always correct or that validation eliminates
 
 ### SmartForm — Completed
 
+**Landing Page:** https://smartform.dhirajarya.in/  
+**Firefox Add-on:** https://addons.mozilla.org/en-US/firefox/addon/smartform-auto-filler/  
+**Chrome (manual install):** https://smartform.dhirajarya.in/#install  
 **Demo:** https://www.youtube.com/watch?v=Wan9QWfXF-Y  
 **Repository:** https://github.com/dhirajaryaa/smartform
 
-SmartForm is a browser extension designed to reduce repetitive form filling. It detects form fields, interprets their context, and uses an AI provider to generate appropriate values.
+SmartForm is a browser extension designed to reduce repetitive form filling. It detects form fields, interprets their context, and supports a free OpenRouter cloud model, bring-your-own API keys (BYOK), or local AI such as Ollama and LM Studio.
 
 The user remains in control of reviewing the generated information and submitting the form.
 
-**Tech stack:** TypeScript, React, WXT, Chrome Extensions, Tailwind CSS, Gemini AI, Groq.
+**Tech stack:** TypeScript, React, WXT, Chrome Extensions, Tailwind CSS, OpenRouter, Ollama, BYOK.
 
 **What it demonstrates:** Browser extension development, DOM interaction, contextual AI generation, and user-controlled automation.
 
@@ -205,6 +208,13 @@ For all utility products, treat the descriptions above as the documented product
 ## 6. Writing & Articles
 
 Dhiraj publishes technical writing at https://dhirajarya.in/blog. The blog and site-wide RSS feed are generated from the same source files.
+
+### SmartForm v2.0: How to Install It Manually and Use It
+**URL:** https://dhirajarya.in/blog/how-to-install-and-use-smartform  
+**Published:** January 2, 2027  
+**Tags:** SmartForm, browser extension, developer tools, OpenRouter, Ollama, privacy.
+
+A practical guide covering SmartForm v2.0 installation on Firefox Add-ons, manual unpacked install on Chrome/Chromium, temporary add-on loading on Firefox, building from source, configuring OpenRouter Free or local Ollama/LM Studio endpoints, multi-profile switching, built-in GrabMail temp inbox, and what fields SmartForm intentionally skips.
 
 ### 2026: The Year I Built, Learned, and Questioned Myself
 **URL:** https://dhirajarya.in/blog/2026-wrap  

@@ -162,6 +162,26 @@ export const getSearchItems = (): SearchItem[] => {
 
     // Blog posts
     {
+      id: "post-how-to-install-and-use-smartform",
+      title: "SmartForm v2.0: How to Install It Manually and Use It",
+      description:
+        "How to install SmartForm on Firefox or manually on Chrome/Chromium, connect OpenRouter Free or local models, use profiles and temp mail.",
+      category: "Writing",
+      href: "/blog/how-to-install-and-use-smartform",
+      icon: FileText,
+      keywords: [
+        "blog",
+        "smartform",
+        "browser extension",
+        "chrome",
+        "firefox",
+        "manual install",
+        "openrouter",
+        "ollama",
+        "temp mail",
+      ],
+    },
+    {
       id: "post-2026-wrap",
       title: "2026: The Year I Built, Learned, and Questioned Myself",
       description:
