@@ -88,7 +88,7 @@ export const Footer = () => {
                     />
                 </div>
                 <p className="mt-4 text-[12px] text-muted-foreground text-center">
-                    © 2026 {profile.name} — built mostly from the internet.
+                    © {new Date().getFullYear()} {profile.name} — built mostly from the internet.
                 </p>
                 <LiveCurrentTime />
                 </div>
