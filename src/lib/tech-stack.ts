@@ -21,6 +21,8 @@ import {
     SiGooglechrome,
     SiRedis,
     SiFramer,
+    SiOpenrouter,
+    SiOllama,
 } from "react-icons/si";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { TbCode } from "react-icons/tb";
@@ -144,5 +146,15 @@ export const techStack: Record<string, TechStack> = {
     "Framer Motion": {
         icon: SiFramer,
         className: "text-pink-600",
+    },
+
+    OpenRouter: {
+        icon: SiOpenrouter,
+        className: "text-black dark:text-white",
+    },
+
+    Ollama: {
+        icon: SiOllama,
+        className: "text-black dark:text-white",
     },
 };

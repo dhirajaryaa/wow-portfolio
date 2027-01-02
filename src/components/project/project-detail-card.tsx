@@ -22,6 +22,7 @@ import {
     User,
 } from "lucide-react";
 import { BsGithub } from "react-icons/bs";
+import { SiFirefoxbrowser, SiGooglechrome } from "react-icons/si";
 
 /* small labelled list used inside the unfolded card */
 const DetailList = ({
@@ -257,6 +258,42 @@ export const ProjectDetailCard = ({
                                             <ArrowUpRight />
                                         )}
                                         {isChromeDemo ? "watch demo" : "live site"}
+                                    </a>
+                                </Button>
+                            )}
+                            {project.links.firefox && (
+                                <Button variant="outline" size="sm" asChild>
+                                    <a
+                                        href={project.links.firefox}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <SiFirefoxbrowser className="size-3.5 text-orange-500" />
+                                        firefox add-on
+                                    </a>
+                                </Button>
+                            )}
+                            {project.links.chrome && (
+                                <Button variant="outline" size="sm" asChild>
+                                    <a
+                                        href={project.links.chrome}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <SiGooglechrome className="size-3.5 text-orange-600" />
+                                        chrome (manual install)
+                                    </a>
+                                </Button>
+                            )}
+                            {project.links.demo && (
+                                <Button variant="outline" size="sm" asChild>
+                                    <a
+                                        href={project.links.demo}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <Play />
+                                        watch demo
                                     </a>
                                 </Button>
                             )}

@@ -50,6 +50,9 @@ export type Project = {
     links: {
         live?: string;
         repo?: string;
+        demo?: string;
+        firefox?: string;
+        chrome?: string;
     };
     status: Status;
     year: string;
@@ -311,10 +314,12 @@ features: [
   {
     slug: "smartform",
     name: "SmartForm",
-    line: "AI-powered Chrome extension that detects form fields and fills them with context-aware generated data.",
+    line: "AI-powered browser extension for Firefox and Chrome (manual install) that detects form fields and fills them with context-aware data.",
     overview:
-      "SmartForm is a browser extension built to reduce repetitive form filling. It detects form fields, understands their context, and uses an AI provider to generate appropriate values while keeping the user in control of the final submission.",
+      "SmartForm is a browser extension built to reduce repetitive form filling. Available on Firefox and for Chrome via manual install, it detects form fields, understands their context, and supports a free OpenRouter model, bring-your-own API keys (BYOK), or local AI (such as Ollama and LM Studio) while keeping the user in control of the final submission.",
 
+    banner: "/projects/smartform/banner.webp",
+    bannerBg: "to-blue-600",
     video: "/projects/smartform/demo.mp4",
 
     tags: [
@@ -323,12 +328,17 @@ features: [
       "WXT",
       "Chrome Extension",
       "Tailwind",
-      "Gemini AI",
-      "Groq",
+      "OpenRouter",
+      "Ollama",
+      "BYOK",
     ],
 
     links: {
-      live: "https://www.youtube.com/watch?v=Wan9QWfXF-Y",
+      live: "https://smartform.dhirajarya.in/",
+      firefox:
+        "https://addons.mozilla.org/en-US/firefox/addon/smartform-auto-filler/",
+      chrome: "https://smartform.dhirajarya.in/#install",
+      demo: "https://www.youtube.com/watch?v=Wan9QWfXF-Y",
       repo: "https://github.com/dhirajaryaa/smartform",
     },
 
@@ -341,7 +351,7 @@ features: [
       "Automatic detection of visible input fields",
       "Support for input, textarea and select elements",
       "Context-aware field matching",
-      "Groq and Google Gemini AI providers",
+      "Free OpenRouter cloud model, BYOK API keys, or local AI (Ollama, LM Studio)",
       "No automatic form submission",
       "Local storage for settings and API keys",
     ],
@@ -619,7 +629,7 @@ export const gearGroups: GearGroup[] = [
                 name: "SmartForm",
                 note: "owned : AI form filler",
                 icon: SiGooglegemini,
-                href: "https://github.com/dhirajaryaa/smartform",
+                href: "https://smartform.dhirajarya.in/",
             },
             { name: "AdGuard AdBlocker", icon: ShieldCheck },
             { name: "uBlock Origin", icon: SiUblockorigin },

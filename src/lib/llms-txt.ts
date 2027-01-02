@@ -66,6 +66,12 @@ export function buildLlmsTxt() {
 
         lines.push(`### ${i + 1}. ${project.name}${label}`);
         if (project.links.live) lines.push(`- **URL:** ${project.links.live}`);
+        if (project.links.firefox)
+            lines.push(`- **Firefox Add-on:** ${project.links.firefox}`);
+        if (project.links.chrome)
+            lines.push(`- **Chrome Manual Install:** ${project.links.chrome}`);
+        if (project.links.demo)
+            lines.push(`- **Demo:** ${project.links.demo}`);
         if (project.links.repo)
             lines.push(`- **Repository:** ${project.links.repo}`);
         lines.push(`- **Description:** ${escape(project.overview)}`);
